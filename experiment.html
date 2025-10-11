@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+#input2, #input3, #input4 {
+  margin-top: 10px;
+}
+</style>
+</head>
+<body>
+<label for="option1">Choose Option:</label>
+<select id="input1">
+  <option value="" selected>Select one</option>
+  <option value="Laboratory Staff">Option 1</option>
+  <option value="2">Option 2</option>
+  <option value="3">Option 3</option>
+</select>
+
+<!-- These will appear/disappear -->
+<div id="opt">
+  <label>Input 2:</label>
+  <input type="text" placeholder="Shown when Option 2 is selected">
+</div>
+
+<div id="input3">
+  <label>Input 3:</label>
+  <select>
+    <option value="">1</option>
+    <option value="">2</option> 
+  </select>
+</div>
+
+<div id="input4">
+  <label>Input 4:</label>
+  <select>
+    <option value="">1</option>
+    <option value="">2</option> 
+  </select>
+</div>
+
+<script>
+const select = document.getElementById('input1');
+const input2 = document.getElementById('opt');
+const input3 = document.getElementById('input3');
+const input4 = document.getElementById('input4');
+
+// Hide all inputs at the start
+[input2, input3, input4].forEach(el => el.style.display = 'none');
+
+select.addEventListener('change', function() {
+  // Hide all first
+  input2.style.display = 'none';
+  input3.style.display = 'none';
+  input4.style.display = 'none';
+
+  // Use switch to decide what to show
+  switch (this.value) {
+    case 'Laboratory Staff':
+      input2.style.display = 'block';
+      break;
+    case '2':
+      input3.style.display = 'block';
+      break;
+    case '3':
+      input4.style.display = 'block';
+    default:
+      // Nothing selected
+      break;
+  }
+});
+</script>
+</body>
+</html>

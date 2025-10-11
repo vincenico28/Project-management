@@ -1,0 +1,14 @@
+.staff-table th, td{
+    border: black solid 1px;
+    padding: 10px;
+}
+
+.lesson-table th, td{
+    border: black solid 1px;
+    padding: 10px;
+}
+
+.training-table th, td{
+    border: black solid 1px;
+    padding: 10px;
+}

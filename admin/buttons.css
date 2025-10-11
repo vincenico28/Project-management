@@ -1,0 +1,76 @@
+.content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 97%;
+  padding-bottom: 600px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.add-button {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.add-button button{
+    background: rgba(255, 255, 255, 0.9);
+    border: black solid 1px;
+    border-radius: 100px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    width: 145px;
+    height: 29px;
+}
+
+.add-button button:hover {
+    background: linear-gradient(135deg, #667eea 25%, #764ba2 100%);
+    color: white;
+    transform: translateY(-1px);
+}
+
+.add-button.active {
+    background: linear-gradient(135deg, #667eea 25%, #764ba2 100%);
+    color: white;
+    box-shadow: 0 4px 20px rgba(102, 126, 234, 0.4);
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.form-actions button{
+    background: rgba(255, 255, 255, 0.9);
+    border: black solid 1px;
+    border-radius: 100px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    width: 145px;
+    height: 29px;
+}
+
+.form-actions button:hover {
+    background: linear-gradient(135deg, #667eea 25%, #764ba2 100%);
+    color: white;
+    transform: translateY(-1px);
+}
+
+.form-actions button.active {
+    background: linear-gradient(135deg, #667eea 25%, #764ba2 100%);
+    color: white;
+    box-shadow: 0 4px 20px rgba(102, 126, 234, 0.4);
+}
+
+.search-container input{
+    width: 145px;
+    height: 25px;
+    border: black solid 1px;
+    border-radius: 50px;
+}
